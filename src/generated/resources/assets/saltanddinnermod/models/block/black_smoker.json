@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "saltanddinnermod:block/black_smoker_bottom",
+    "side": "saltanddinnermod:block/black_smoker_side",
+    "top": "saltanddinnermod:block/black_smoker_top"
+  }
+}

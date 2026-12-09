@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:root",
+  "criteria": {
+    "has_oxygen_overdose": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:meganeuropsis_giant_wing"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.oxygen_overdose.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:meganeuropsis_giant_wing"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.oxygen_overdose.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_oxygen_overdose"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

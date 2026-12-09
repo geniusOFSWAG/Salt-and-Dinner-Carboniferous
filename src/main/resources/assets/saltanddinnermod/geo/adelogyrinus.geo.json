@@ -1,0 +1,137 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.adelogyrinus",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 2.4,
+        "visible_bounds_height": 0.9,
+        "visible_bounds_offset": [
+          0,
+          0.45,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0,
+            2,
+            -2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                1.0,
+                -6.0
+              ],
+              "size": [
+                3,
+                2,
+                8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "body",
+          "pivot": [
+            0,
+            2,
+            -6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                1.0,
+                -9.5
+              ],
+              "size": [
+                3,
+                2,
+                4
+              ],
+              "uv": [
+                23,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tail_1",
+          "parent": "body",
+          "pivot": [
+            0,
+            2,
+            1.8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                1.0,
+                1.8
+              ],
+              "size": [
+                3,
+                2,
+                6
+              ],
+              "uv": [
+                38,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tail_2",
+          "parent": "tail_1",
+          "pivot": [
+            0,
+            2,
+            7.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.0,
+                1.0,
+                7.5
+              ],
+              "size": [
+                2,
+                2,
+                6
+              ],
+              "uv": [
+                57,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

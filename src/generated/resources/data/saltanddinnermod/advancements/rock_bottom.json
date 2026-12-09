@@ -1,0 +1,42 @@
+{
+  "parent": "saltanddinnermod:tooth_whorl_debate",
+  "criteria": {
+    "in_vents": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "saltanddinnermod:carbon_hydrothermal_vents"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.rock_bottom.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:tooth_whorl_fragment"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.rock_bottom.title"
+    }
+  },
+  "requirements": [
+    [
+      "in_vents"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

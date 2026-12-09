@@ -1,0 +1,65 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.pulmonoscorpius.idle": {
+      "loop": true,
+      "bones": {
+        "claw_left": { "rotation": [0, "math.sin(query.anim_time * 120) * 6", 0] },
+        "claw_right": { "rotation": [0, "-math.sin(query.anim_time * 120) * 6", 0] },
+        "tail_2": { "rotation": ["math.sin(query.anim_time * 140) * 5", 0, 0] },
+        "stinger": { "rotation": ["math.cos(query.anim_time * 140) * 8", 0, 0] }
+      }
+    },
+    "animation.pulmonoscorpius.walk": {
+      "loop": true,
+      "bones": {
+        "body": { "rotation": [0, "math.sin(query.anim_time * 360) * 4", 0] },
+        "leg_l1": { "rotation": [0, "math.sin(query.anim_time * 720) * 22", 0] },
+        "leg_l2": { "rotation": [0, "math.sin(query.anim_time * 720 + 180) * 22", 0] },
+        "leg_l3": { "rotation": [0, "math.sin(query.anim_time * 720) * 22", 0] },
+        "leg_l4": { "rotation": [0, "math.sin(query.anim_time * 720 + 180) * 22", 0] },
+        "leg_r1": { "rotation": [0, "math.sin(query.anim_time * 720 + 180) * 22", 0] },
+        "leg_r2": { "rotation": [0, "math.sin(query.anim_time * 720) * 22", 0] },
+        "leg_r3": { "rotation": [0, "math.sin(query.anim_time * 720 + 180) * 22", 0] },
+        "leg_r4": { "rotation": [0, "math.sin(query.anim_time * 720) * 22", 0] }
+      }
+    },
+    "animation.pulmonoscorpius.attack": {
+      "animation_length": 0.7,
+      "bones": {
+        "claw_left": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.25": [0, 28, 0],
+            "0.50": [0, -24, 0],
+            "0.70": [0, 0, 0]
+          }
+        },
+        "claw_right": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.25": [0, -28, 0],
+            "0.50": [0, 24, 0],
+            "0.70": [0, 0, 0]
+          }
+        },
+        "tail_2": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.25": [-15, 0, 0],
+            "0.50": [48, 0, 0],
+            "0.70": [0, 0, 0]
+          }
+        },
+        "tail_3": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.25": [-15, 0, 0],
+            "0.50": [45, 0, 0],
+            "0.70": [0, 0, 0]
+          }
+        }
+      }
+    }
+  }
+}

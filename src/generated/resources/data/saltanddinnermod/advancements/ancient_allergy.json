@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:root",
+  "criteria": {
+    "has_ancient_allergy": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:spore_dust"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.ancient_allergy.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:spore_dust"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.ancient_allergy.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_ancient_allergy"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

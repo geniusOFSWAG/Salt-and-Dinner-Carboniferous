@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "saltanddinnermod:arthropleura_shell_piece"
+    }
+  },
+  "pattern": [
+    "S S",
+    "SSS",
+    "SSS"
+  ],
+  "result": {
+    "item": "saltanddinnermod:arthropleura_chestplate"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,301 @@
+{
+  "carvers": {},
+  "creature_spawn_probability": 0.32,
+  "downfall": 0.95,
+  "effects": {
+    "ambient_sound": "minecraft:ambient.basalt_deltas.loop",
+    "fog_color": 10014656,
+    "foliage_color": 2578731,
+    "grass_color": 3305013,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.crimson_forest.mood",
+      "tick_delay": 4500
+    },
+    "music": {
+      "max_delay": 24000,
+      "min_delay": 12000,
+      "replace_current_music": false,
+      "sound": "minecraft:music.overworld.lush_caves"
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:spore_blossom_air"
+      },
+      "probability": 0.018
+    },
+    "sky_color": 8108196,
+    "water_color": 2513998,
+    "water_fog_color": 1125927
+  },
+  "features": [
+    [],
+    [
+      "saltanddinnermod:carbon_marsh_placed",
+      "saltanddinnermod:carbon_stream_placed"
+    ],
+    [
+      "minecraft:amethyst_geode"
+    ],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel",
+      "minecraft:ore_granite_upper",
+      "minecraft:ore_granite_lower",
+      "minecraft:ore_diorite_upper",
+      "minecraft:ore_diorite_lower",
+      "minecraft:ore_andesite_upper",
+      "minecraft:ore_andesite_lower",
+      "minecraft:ore_tuff",
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_gold_lower",
+      "minecraft:ore_redstone",
+      "minecraft:ore_redstone_lower",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_lapis_buried",
+      "minecraft:ore_copper",
+      "minecraft:underwater_magma",
+      "minecraft:disk_sand",
+      "minecraft:disk_clay",
+      "minecraft:disk_gravel"
+    ],
+    [],
+    [
+      "minecraft:spring_water"
+    ],
+    [
+      "minecraft:glow_lichen",
+      "saltanddinnermod:carbon_vegetation_placed",
+      "saltanddinnermod:fallen_tree_placed",
+      "saltanddinnermod:carbon_fern_patch_placed",
+      "saltanddinnermod:carbon_tall_ferns_placed",
+      "saltanddinnermod:carbon_floating_plants_placed",
+      "saltanddinnermod:carbon_water_plants_placed",
+      "saltanddinnermod:carbon_coral_reef_placed",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal"
+    ]
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [
+      {
+        "type": "saltanddinnermod:diplocaulus",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 20
+      }
+    ],
+    "creature": [
+      {
+        "type": "saltanddinnermod:arthropleura",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 16
+      },
+      {
+        "type": "saltanddinnermod:greererpeton",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "saltanddinnermod:pederpes",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "saltanddinnermod:hylonomus",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 8
+      },
+      {
+        "type": "saltanddinnermod:amphibamus",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "saltanddinnermod:euphoberia",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "saltanddinnermod:megalocephalus",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "saltanddinnermod:bojophlebia",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "saltanddinnermod:protophasma",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 9
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "saltanddinnermod:meganeura",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 8
+      },
+      {
+        "type": "saltanddinnermod:meganeuropsis",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 8
+      },
+      {
+        "type": "saltanddinnermod:pulmonoscorpius",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 7
+      },
+      {
+        "type": "saltanddinnermod:proterogyrinus",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 8
+      },
+      {
+        "type": "saltanddinnermod:pholiderpeton",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 8
+      },
+      {
+        "type": "saltanddinnermod:anthracosaurus",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 7
+      },
+      {
+        "type": "saltanddinnermod:eogyrinus",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 7
+      },
+      {
+        "type": "saltanddinnermod:eryops",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 7
+      },
+      {
+        "type": "saltanddinnermod:edops",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 7
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [
+      {
+        "type": "saltanddinnermod:stethacanthus",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "saltanddinnermod:orodus",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "saltanddinnermod:tristychius",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 14
+      },
+      {
+        "type": "saltanddinnermod:tullimonstrum",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 12
+      },
+      {
+        "type": "saltanddinnermod:eurynotus",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 16
+      },
+      {
+        "type": "saltanddinnermod:adelogyrinus",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 10
+      }
+    ],
+    "water_creature": [
+      {
+        "type": "saltanddinnermod:helicoprion_bessonowi",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 6
+      },
+      {
+        "type": "saltanddinnermod:helicoprion_davisii",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 4
+      },
+      {
+        "type": "saltanddinnermod:edestus",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 7
+      },
+      {
+        "type": "saltanddinnermod:xenacanthus",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "saltanddinnermod:ctenacanthus",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "saltanddinnermod:hybodus",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "saltanddinnermod:crassigyrinus",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 8
+      }
+    ]
+  },
+  "temperature": 0.85
+}

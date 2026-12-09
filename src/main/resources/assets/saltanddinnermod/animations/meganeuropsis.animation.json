@@ -1,0 +1,38 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.meganeuropsis.fly": {
+      "loop": true,
+      "bones": {
+        "wing_fl": {
+          "rotation": [
+            0,
+            0,
+            "math.sin(query.anim_time * 1620) * 34"
+          ]
+        },
+        "wing_fr": {
+          "rotation": [
+            0,
+            0,
+            "-math.sin(query.anim_time * 1620) * 34"
+          ]
+        },
+        "wing_bl": {
+          "rotation": [
+            0,
+            0,
+            "math.sin(query.anim_time * 1620 - 55) * 30"
+          ]
+        },
+        "wing_br": {
+          "rotation": [
+            0,
+            0,
+            "-math.sin(query.anim_time * 1620 - 55) * 30"
+          ]
+        }
+      }
+    }
+  }
+}

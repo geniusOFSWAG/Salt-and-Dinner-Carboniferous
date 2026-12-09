@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:boomerang_head",
+  "criteria": {
+    "has_moved_out": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:hylonomus_shed_skin"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.moved_out.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:hylonomus_shed_skin"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.moved_out.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_moved_out"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

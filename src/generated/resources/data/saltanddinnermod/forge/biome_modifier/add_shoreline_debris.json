@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "saltanddinnermod:carbon",
+    "saltanddinnermod:carbon_upland_forest",
+    "saltanddinnermod:carbon_plains",
+    "saltanddinnermod:carbon_semi_desert",
+    "saltanddinnermod:carbon_sea"
+  ],
+  "features": "saltanddinnermod:shoreline_debris_placed",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": "saltanddinnermod:sigillaria_tree",
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": "saltanddinnermod:lepidodendron_tree",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.35,
+        "feature": {
+          "feature": "saltanddinnermod:sigillaria_tree",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.25,
+        "feature": {
+          "feature": "saltanddinnermod:giant_horsetail_patch",
+          "placement": []
+        }
+      }
+    ]
+  }
+}

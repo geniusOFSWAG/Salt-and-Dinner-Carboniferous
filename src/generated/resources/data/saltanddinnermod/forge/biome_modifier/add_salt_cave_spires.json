@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "saltanddinnermod:salt_cave_spires_placed",
+  "step": "underground_decoration"
+}

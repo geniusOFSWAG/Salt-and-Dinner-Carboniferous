@@ -1,0 +1,98 @@
+{
+  "parent": "saltanddinnermod:tooth_whorl_debate",
+  "criteria": {
+    "has_brush": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:stethacanthus_anvil_brush"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_eryops": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:eryops_claw"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_horn": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:diplocaulus_boomerang_horn"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_tully": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:tullimonstrum_proboscis"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_whorl": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:giant_tooth_whorl"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.paleo_phd.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:eryops_claw"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.paleo_phd.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_whorl"
+    ],
+    [
+      "has_eryops"
+    ],
+    [
+      "has_horn"
+    ],
+    [
+      "has_brush"
+    ],
+    [
+      "has_tully"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

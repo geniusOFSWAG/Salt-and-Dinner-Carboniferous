@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:salty_player",
+  "criteria": {
+    "has_acid_bath": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:hydrochloric_acid_bucket"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.acid_bath.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:hydrochloric_acid_bucket"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.acid_bath.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_acid_bath"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

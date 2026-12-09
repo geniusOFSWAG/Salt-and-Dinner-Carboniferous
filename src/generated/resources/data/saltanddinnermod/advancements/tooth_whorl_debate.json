@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:root",
+  "criteria": {
+    "has_tooth_whorl_debate": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:giant_tooth_whorl"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.tooth_whorl_debate.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:giant_tooth_whorl"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.tooth_whorl_debate.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_tooth_whorl_debate"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "saltanddinnermod:block/sigillaria_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "saltanddinnermod:block/sigillaria_log"
+    },
+    "axis=z": {
+      "model": "saltanddinnermod:block/sigillaria_log_horizontal",
+      "x": 90
+    }
+  }
+}

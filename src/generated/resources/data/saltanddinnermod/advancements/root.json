@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_salt": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:raw_salt"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "saltanddinnermod:textures/block/limestone.png",
+    "description": {
+      "translate": "advancements.saltanddinnermod.root.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:salt_crystal"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_salt"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

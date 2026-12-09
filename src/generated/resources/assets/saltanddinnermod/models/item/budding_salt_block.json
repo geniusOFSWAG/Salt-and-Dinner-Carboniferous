@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "saltanddinnermod:block/budding_salt_block"
+  }
+}

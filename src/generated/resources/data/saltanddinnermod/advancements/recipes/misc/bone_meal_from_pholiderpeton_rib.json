@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pholiderpeton_rib": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:pholiderpeton_rib"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "saltanddinnermod:bone_meal_from_pholiderpeton_rib"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_pholiderpeton_rib",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "saltanddinnermod:bone_meal_from_pholiderpeton_rib"
+    ]
+  },
+  "sends_telemetry_event": false
+}

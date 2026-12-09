@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:tooth_whorl_debate",
+  "criteria": {
+    "has_scissor_mouth": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:edestus_jaw_blade"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.scissor_mouth.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:edestus_jaw_blade"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.scissor_mouth.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_scissor_mouth"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

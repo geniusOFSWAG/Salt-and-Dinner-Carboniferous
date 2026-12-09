@@ -1,0 +1,144 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "data": {
+                  "Name": "saltanddinnermod:palaeochara"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:asterophyllites"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:charophyta"
+                },
+                "weight": 4
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:calamostachys"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:chaloneria"
+                },
+                "weight": 2
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:dasycladales"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:red_algae"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:isoetes"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:equisetales"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:rugosa"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:favosites"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:eugonophyllum"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:ivanovia"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:syringoporidae"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:lithostrotion"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:caninia"
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "saltanddinnermod:solenopora"
+                },
+                "weight": 3
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": "minecraft:water"
+              },
+              {
+                "type": "minecraft:solid",
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "tries": 56,
+    "xz_spread": 7,
+    "y_spread": 2
+  }
+}

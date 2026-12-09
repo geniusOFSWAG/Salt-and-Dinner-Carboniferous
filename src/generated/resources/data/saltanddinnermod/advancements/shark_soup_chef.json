@@ -1,0 +1,36 @@
+{
+  "parent": "saltanddinnermod:french_cuisine",
+  "criteria": {
+    "eat_shark_soup_chef": {
+      "conditions": {
+        "item": {
+          "items": [
+            "saltanddinnermod:shark_fin_soup"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.shark_soup_chef.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:shark_fin_soup"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.shark_soup_chef.title"
+    }
+  },
+  "requirements": [
+    [
+      "eat_shark_soup_chef"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

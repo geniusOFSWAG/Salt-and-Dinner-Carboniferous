@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:boomerang_head",
+  "criteria": {
+    "has_six_toes": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:pederpes_six_toed_claw"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.six_toes.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:pederpes_six_toed_claw"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.six_toes.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_six_toes"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

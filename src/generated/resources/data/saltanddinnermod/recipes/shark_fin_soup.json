@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "saltanddinnermod:raw_shark_meat"
+    },
+    {
+      "item": "saltanddinnermod:crushed_salt"
+    },
+    {
+      "item": "saltanddinnermod:carbon_fern"
+    }
+  ],
+  "result": {
+    "item": "saltanddinnermod:shark_fin_soup"
+  }
+}

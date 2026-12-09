@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "saltanddinnermod:item/crassigyrinus_jaw_shard"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:root",
+  "criteria": {
+    "has_ironing_board": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:stethacanthus_anvil_brush"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.ironing_board.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:stethacanthus_anvil_brush"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.ironing_board.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_ironing_board"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

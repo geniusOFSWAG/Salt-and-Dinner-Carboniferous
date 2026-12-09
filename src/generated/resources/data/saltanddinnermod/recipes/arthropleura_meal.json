@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "saltanddinnermod:arthropleura_shell_piece"
+    },
+    {
+      "item": "saltanddinnermod:cooked_arthropleura_meat"
+    },
+    {
+      "item": "saltanddinnermod:salt"
+    }
+  ],
+  "result": {
+    "item": "saltanddinnermod:arthropleura_meal"
+  }
+}

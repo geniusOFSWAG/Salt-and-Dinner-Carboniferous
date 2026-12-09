@@ -1,0 +1,40 @@
+{
+  "parent": "saltanddinnermod:root",
+  "criteria": {
+    "kill_king_larva": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "saltanddinnermod:king_larva"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.salty_player.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:salt_crystal"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.salty_player.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill_king_larva"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

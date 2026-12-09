@@ -1,0 +1,54 @@
+{
+  "parent": "saltanddinnermod:oxygen_overdose",
+  "criteria": {
+    "full_set": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:arthropleura_helmet"
+            ]
+          },
+          {
+            "items": [
+              "saltanddinnermod:arthropleura_chestplate"
+            ]
+          },
+          {
+            "items": [
+              "saltanddinnermod:arthropleura_leggings"
+            ]
+          },
+          {
+            "items": [
+              "saltanddinnermod:arthropleura_boots"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.carpet_armor.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:arthropleura_chestplate",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.carpet_armor.title"
+    }
+  },
+  "requirements": [
+    [
+      "full_set"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

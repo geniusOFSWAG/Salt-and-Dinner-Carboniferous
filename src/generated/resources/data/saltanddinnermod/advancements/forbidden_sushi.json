@@ -1,0 +1,36 @@
+{
+  "parent": "saltanddinnermod:french_cuisine",
+  "criteria": {
+    "eat_forbidden_sushi": {
+      "conditions": {
+        "item": {
+          "items": [
+            "saltanddinnermod:raw_tristychius"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.forbidden_sushi.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:raw_tristychius"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.forbidden_sushi.title"
+    }
+  },
+  "requirements": [
+    [
+      "eat_forbidden_sushi"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

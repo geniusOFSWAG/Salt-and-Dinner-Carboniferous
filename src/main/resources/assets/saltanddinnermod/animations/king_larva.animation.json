@@ -1,0 +1,108 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.king_larva.move": {
+      "loop": true,
+      "bones": {
+        "thorax": {
+          "scale": [
+            "1 + math.sin(query.anim_time * 240) * 0.04",
+            "1 - math.sin(query.anim_time * 240) * 0.04",
+            1
+          ]
+        },
+        "abdomen": {
+          "scale": [
+            "1 + math.sin(query.anim_time * 240 - 90) * 0.06",
+            "1 - math.sin(query.anim_time * 240 - 90) * 0.05",
+            1
+          ]
+        },
+        "head": {
+          "rotation": [
+            "math.sin(query.anim_time * 240) * 5",
+            "math.cos(query.anim_time * 180) * 6",
+            0
+          ]
+        }
+      }
+    },
+    "animation.king_larva.slam": {
+      "animation_length": 0.9,
+      "bones": {
+        "head": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.35": [
+              -35,
+              0,
+              0
+            ],
+            "0.55": [
+              25,
+              0,
+              0
+            ],
+            "0.9": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "thorax": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.35": [
+              -15,
+              0,
+              0
+            ],
+            "0.55": [
+              10,
+              0,
+              0
+            ],
+            "0.9": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "abdomen": {
+          "scale": {
+            "0.0": [
+              1,
+              1,
+              1
+            ],
+            "0.4": [
+              1.12,
+              0.88,
+              1.12
+            ],
+            "0.6": [
+              0.95,
+              1.08,
+              0.95
+            ],
+            "0.9": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      }
+    }
+  }
+}

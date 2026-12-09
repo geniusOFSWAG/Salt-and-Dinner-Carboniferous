@@ -1,0 +1,36 @@
+{
+  "parent": "saltanddinnermod:root",
+  "criteria": {
+    "eat_french_cuisine": {
+      "conditions": {
+        "item": {
+          "items": [
+            "saltanddinnermod:cooked_amphibian_leg"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.french_cuisine.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:cooked_amphibian_leg"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.french_cuisine.title"
+    }
+  },
+  "requirements": [
+    [
+      "eat_french_cuisine"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

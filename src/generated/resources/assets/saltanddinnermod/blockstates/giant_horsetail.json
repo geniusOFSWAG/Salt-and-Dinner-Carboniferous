@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "top=false": {
+      "model": "saltanddinnermod:block/giant_horsetail_body"
+    },
+    "top=true": {
+      "model": "saltanddinnermod:block/giant_horsetail_top"
+    }
+  }
+}

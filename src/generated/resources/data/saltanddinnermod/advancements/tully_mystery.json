@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:root",
+  "criteria": {
+    "has_tully_mystery": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:tullimonstrum_proboscis"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.tully_mystery.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:tullimonstrum_proboscis"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.tully_mystery.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_tully_mystery"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

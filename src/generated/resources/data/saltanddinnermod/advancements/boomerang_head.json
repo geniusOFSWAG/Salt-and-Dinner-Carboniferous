@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:root",
+  "criteria": {
+    "has_boomerang_head": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:diplocaulus_boomerang_horn"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.boomerang_head.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:diplocaulus_boomerang_horn"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.boomerang_head.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_boomerang_head"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

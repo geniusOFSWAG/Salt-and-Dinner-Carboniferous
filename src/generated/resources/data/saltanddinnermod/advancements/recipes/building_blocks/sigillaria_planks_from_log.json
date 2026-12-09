@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sigillaria_log": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:sigillaria_log"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "saltanddinnermod:sigillaria_planks_from_log"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_sigillaria_log",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "saltanddinnermod:sigillaria_planks_from_log"
+    ]
+  },
+  "sends_telemetry_event": false
+}

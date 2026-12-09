@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "Y": {
+      "item": "saltanddinnermod:salt_crystal"
+    }
+  },
+  "pattern": [
+    "YYY",
+    "YYY",
+    "YYY"
+  ],
+  "result": {
+    "item": "saltanddinnermod:salt_crystal_block"
+  },
+  "show_notification": true
+}

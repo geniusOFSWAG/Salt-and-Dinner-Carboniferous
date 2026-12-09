@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.25,
+  "group": "salt",
+  "ingredient": {
+    "item": "saltanddinnermod:raw_salt"
+  },
+  "result": "saltanddinnermod:salt"
+}

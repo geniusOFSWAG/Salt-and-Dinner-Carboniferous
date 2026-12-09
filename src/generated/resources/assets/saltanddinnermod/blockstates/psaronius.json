@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "saltanddinnermod:block/psaronius_bottom"
+    },
+    "half=upper": {
+      "model": "saltanddinnermod:block/psaronius_top"
+    }
+  }
+}

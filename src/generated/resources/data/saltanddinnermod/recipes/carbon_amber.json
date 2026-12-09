@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "item": "saltanddinnermod:lepidodendron_resin"
+    },
+    "S": {
+      "item": "saltanddinnermod:spore_dust"
+    }
+  },
+  "pattern": [
+    " R ",
+    "RSR",
+    " R "
+  ],
+  "result": {
+    "item": "saltanddinnermod:carbon_amber"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,70 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "all": "saltanddinnermod:block/caninia",
+    "particle": "saltanddinnermod:block/caninia"
+  },
+  "display": {
+    "gui": {
+      "rotation": [30, 225, 0],
+      "translation": [0, 1, 0],
+      "scale": [0.85, 0.85, 0.85]
+    }
+  },
+  "elements": [
+    {
+      "from": [5.5, 0, 6.0],
+      "to": [10.5, 3.5, 11.0],
+      "shade": true,
+      "faces": {
+        "north": {"uv": [8, 8, 16, 16], "texture": "#all"},
+        "south": {"uv": [8, 8, 16, 16], "texture": "#all"},
+        "east":  {"uv": [8, 8, 16, 16], "texture": "#all"},
+        "west":  {"uv": [8, 8, 16, 16], "texture": "#all"},
+        "up":    {"uv": [8, 8, 16, 16], "texture": "#all"},
+        "down":  {"uv": [8, 8, 16, 16], "texture": "#all"}
+      }
+    },
+    {
+      "from": [4.8, 3.0, 5.2],
+      "to": [11.2, 8.0, 11.6],
+      "shade": true,
+      "rotation": {"origin": [8, 3.5, 8], "axis": "x", "angle": 22.5},
+      "faces": {
+        "north": {"uv": [8, 4, 16, 16], "texture": "#all"},
+        "south": {"uv": [8, 4, 16, 16], "texture": "#all"},
+        "east":  {"uv": [8, 4, 16, 16], "texture": "#all"},
+        "west":  {"uv": [8, 4, 16, 16], "texture": "#all"},
+        "up":    {"uv": [8, 4, 16, 16], "texture": "#all"},
+        "down":  {"uv": [8, 4, 16, 16], "texture": "#all"}
+      }
+    },
+    {
+      "from": [4.0, 7.5, 3.8],
+      "to": [12.0, 13.0, 11.8],
+      "shade": true,
+      "faces": {
+        "north": {"uv": [8, 0, 16, 16], "texture": "#all"},
+        "south": {"uv": [8, 0, 16, 16], "texture": "#all"},
+        "east":  {"uv": [8, 0, 16, 16], "texture": "#all"},
+        "west":  {"uv": [8, 0, 16, 16], "texture": "#all"},
+        "up":    {"uv": [8, 0, 16, 16], "texture": "#all"},
+        "down":  {"uv": [8, 0, 16, 16], "texture": "#all"}
+      }
+    },
+    {
+      "from": [3.8, 13.0, 3.6],
+      "to": [12.2, 14.8, 12.0],
+      "shade": true,
+      "faces": {
+        "north": {"uv": [8, 0, 16, 4], "texture": "#all"},
+        "south": {"uv": [8, 0, 16, 4], "texture": "#all"},
+        "east":  {"uv": [8, 0, 16, 4], "texture": "#all"},
+        "west":  {"uv": [8, 0, 16, 4], "texture": "#all"},
+        "up":    {"uv": [0, 0, 8, 8], "texture": "#all"},
+        "down":  {"uv": [8, 0, 16, 4], "texture": "#all"}
+      }
+    }
+  ]
+}

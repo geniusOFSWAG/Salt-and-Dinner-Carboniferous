@@ -1,0 +1,38 @@
+{
+  "parent": "saltanddinnermod:oxygen_overdose",
+  "criteria": {
+    "has_nope_scorpion": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "saltanddinnermod:scorpion_stinger"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.saltanddinnermod.nope_scorpion.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "saltanddinnermod:scorpion_stinger"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.saltanddinnermod.nope_scorpion.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_nope_scorpion"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

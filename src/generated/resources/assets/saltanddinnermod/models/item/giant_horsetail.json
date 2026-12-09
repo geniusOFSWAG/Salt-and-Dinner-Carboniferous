@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "saltanddinnermod:block/giant_horsetail_top_leaves"
+  }
+}

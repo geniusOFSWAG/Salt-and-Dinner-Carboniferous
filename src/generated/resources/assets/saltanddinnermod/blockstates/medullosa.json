@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "saltanddinnermod:block/medullosa_bottom"
+    },
+    "half=upper": {
+      "model": "saltanddinnermod:block/medullosa_top"
+    }
+  }
+}

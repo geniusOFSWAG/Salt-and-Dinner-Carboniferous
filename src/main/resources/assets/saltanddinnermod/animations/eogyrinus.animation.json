@@ -1,0 +1,132 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.eogyrinus.move": {
+      "loop": true,
+      "bones": {
+        "tail_1": {
+          "rotation": [
+            0,
+            "math.sin(query.anim_time * 320) * 16",
+            0
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            0,
+            "math.sin(query.anim_time * 320 - 60) * 24",
+            0
+          ]
+        },
+        "leg_fl": {
+          "rotation": [
+            "math.sin(query.anim_time * 320) * 24",
+            0,
+            0
+          ]
+        },
+        "leg_fr": {
+          "rotation": [
+            "-math.sin(query.anim_time * 320) * 24",
+            0,
+            0
+          ]
+        },
+        "leg_bl": {
+          "rotation": [
+            "-math.sin(query.anim_time * 320) * 24",
+            0,
+            0
+          ]
+        },
+        "leg_br": {
+          "rotation": [
+            "math.sin(query.anim_time * 320) * 24",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.eogyrinus.idle": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "scale": [
+            1.0,
+            "1.0 + math.sin(query.anim_time * 120) * 0.03",
+            1.0
+          ]
+        },
+        "tail_1": {
+          "rotation": [
+            0,
+            "math.sin(query.anim_time * 95) * 6",
+            0
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            0,
+            "math.sin(query.anim_time * 95 - 50) * 10",
+            0
+          ]
+        }
+      }
+    },
+    "animation.eogyrinus.swim": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": [
+            0,
+            "math.sin(query.anim_time * 360) * 8",
+            "math.sin(query.anim_time * 360) * 5"
+          ]
+        },
+        "tail_1": {
+          "rotation": [
+            0,
+            "math.sin(query.anim_time * 360 - 55) * 20",
+            0
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            0,
+            "math.sin(query.anim_time * 360 - 115) * 28",
+            0
+          ]
+        },
+        "leg_fl": {
+          "rotation": [
+            48,
+            0,
+            -18
+          ]
+        },
+        "leg_fr": {
+          "rotation": [
+            48,
+            0,
+            18
+          ]
+        },
+        "leg_bl": {
+          "rotation": [
+            55,
+            0,
+            -15
+          ]
+        },
+        "leg_br": {
+          "rotation": [
+            55,
+            0,
+            15
+          ]
+        }
+      }
+    }
+  }
+}

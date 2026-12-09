@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "saltanddinnermod:block/shoreline_debris",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "saltanddinnermod:block/shoreline_debris"
+    },
+    "facing=south": {
+      "model": "saltanddinnermod:block/shoreline_debris",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "saltanddinnermod:block/shoreline_debris",
+      "y": 270
+    }
+  }
+}
